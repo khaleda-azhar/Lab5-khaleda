@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "249980638326",
+    "project_id": "lab5-khaleda",
+    "storage_bucket": "lab5-khaleda.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:249980638326:android:219e46775b807779d5bb57",
+        "android_client_info": {
+          "package_name": "com.example.lab5_khaleda"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC-n2ZssBmCrF1PvZsRKTMpaB0i96NkEeI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
